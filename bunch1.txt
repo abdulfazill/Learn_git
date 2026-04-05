@@ -1,0 +1,3 @@
+bunch file to demostrate adding all files at once
+
+added extra new text here
